@@ -23,7 +23,7 @@ compress_empty_line_feature = false
     fs::create_dir_all(&target_config_dir).expect("Failed to create target config directory");
 
     let target_config_file = target_config_dir.join("ricat_cfg.toml");
-    fs::copy(&config_file, &target_config_file).expect("Failed to copy config file");
+    fs::copy(&config_file, &target_config_file).expect("Failed tareo copy config file");
 
     println!(
         "cargo:rustc-env=RICAT_CONFIG_DIR={}",
